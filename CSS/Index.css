@@ -1,0 +1,371 @@
+/* ========= CONFIGURACIÓN GENERAL ========= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:linear-gradient(
+        180deg,
+        #d98972,
+        #c97760,
+        #b86854
+    );
+
+    overflow-x:hidden;
+}
+
+/* ========= NAVBAR ========= */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    background:#1e1e1e;
+
+    padding:15px 25px;
+
+    position:relative;
+
+    z-index:1001;
+}
+
+.logo{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:1.5rem;
+
+    font-weight:bold;
+}
+
+/* ========= BOTON MENÚ ========= */
+
+.hamburger{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+    width:28px;
+
+    height:20px;
+
+    background:none;
+
+    border:none;
+
+    cursor:pointer;
+}
+
+.hamburger span{
+
+    width:100%;
+
+    height:3px;
+
+    background:white;
+
+    border-radius:4px;
+
+    transition:.3s;
+}
+
+.hamburger.active span:nth-child(1){
+
+    transform:
+    translateY(8px)
+    rotate(45deg);
+}
+
+.hamburger.active span:nth-child(2){
+    opacity:0;
+}
+
+.hamburger.active span:nth-child(3){
+
+    transform:
+    translateY(-8px)
+    rotate(-45deg);
+}
+
+/* ========= MENÚ LATERAL ========= */
+
+.side-menu{
+
+    position:fixed;
+
+    top:0;
+    left:-280px;
+
+    width:280px;
+    height:100vh;
+
+    background:#252525;
+
+    padding-top:80px;
+
+    transition:.35s;
+
+    z-index:1000;
+
+    box-shadow:
+    4px 0 15px rgba(0,0,0,.3);
+}
+
+.side-menu.active{
+    left:0;
+}
+
+.side-menu ul{
+    list-style:none;
+}
+
+.side-menu li{
+    border-bottom:1px solid #a84e4e;
+}
+
+.side-menu a{
+
+    display:block;
+
+    padding:18px 25px;
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:1.1rem;
+
+    transition:.3s;
+}
+
+.side-menu a:hover{
+
+    background:#7a2727;
+
+    padding-left:32px;
+}
+
+/* ========= OVERLAY ========= */
+
+.overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+    rgba(168,21,21,.5);
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:.3s;
+
+    z-index:999;
+}
+
+.overlay.active{
+    opacity:1;
+    visibility:visible;
+}
+
+/* ========= INICIO ========= */
+
+.inicio{
+
+    min-height:90vh;
+
+    display:flex;
+
+    align-items:center;
+
+    padding:50px 8%;
+}
+
+.contenido-inicio{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:60px;
+}
+
+.texto-inicio{
+    flex:1;
+}
+
+.texto-inicio h1{
+
+    font-size:5rem;
+
+    color:white;
+
+    margin-bottom:20px;
+
+    text-shadow:
+    0 4px 15px rgba(0,0,0,.2);
+}
+
+.texto-inicio p{
+
+    font-size:1.2rem;
+
+    color:white;
+
+    line-height:1.8;
+
+    text-align:justify;
+}
+
+.imagen-inicio{
+    flex:1;
+    text-align:center;
+}
+
+.imagen-inicio img{
+
+    width:450px;
+
+    max-width:100%;
+
+    transition:.5s;
+}
+
+.imagen-inicio img:hover{
+
+    transform:
+    scale(1.05)
+    rotate(2deg);
+}
+
+/* ========= FOOTER ========= */
+
+.footer{
+
+    margin-top:100px;
+
+    padding:60px 20px;
+
+    background:#111;
+
+    text-align:center;
+
+    border-top:
+    2px solid rgba(255,170,0,.3);
+}
+
+.footer h3{
+
+    color:#ffcc00;
+
+    font-size:2rem;
+
+    margin-bottom:15px;
+
+    text-transform:uppercase;
+
+    letter-spacing:2px;
+}
+
+.footer p{
+
+    color:#d8d8d8;
+
+    margin:8px 0;
+
+    line-height:1.7;
+}
+
+.creditos{
+
+    margin-top:30px;
+
+    padding-top:20px;
+
+    border-top:
+    1px solid rgba(255,255,255,.1);
+}
+
+.creditos p:first-child{
+
+    color:#ffcc00;
+
+    font-weight:600;
+
+    margin-bottom:15px;
+}
+
+/* ========= SCROLL ========= */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#111;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#ff8c00;
+    border-radius:20px;
+}
+
+/* ========= RESPONSIVE ========= */
+
+@media(max-width:900px){
+
+    .contenido-inicio{
+
+        flex-direction:column;
+
+        text-align:center;
+    }
+
+    .texto-inicio h1{
+        font-size:3rem;
+    }
+
+    .texto-inicio p{
+        text-align:center;
+    }
+
+    .imagen-inicio img{
+        width:300px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .navbar{
+        padding:15px;
+    }
+
+    .logo{
+        font-size:1.2rem;
+    }
+
+    .footer h3{
+        font-size:1.5rem;
+    }
+
+}
