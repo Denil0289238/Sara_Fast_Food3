@@ -1,5 +1,5 @@
 
-/* ========= CONFIGURACIÓN GENERAL ========= */
+
 
 *{
     margin:0;
@@ -18,7 +18,7 @@ body{
     color:white;
 }
 
-/* ========= ENCABEZADO ========= */
+
 
 .menu-header{
     text-align:center;
@@ -61,7 +61,7 @@ body{
     }
 }
 
-/* ========= SECCIONES ========= */
+
 
 .menu-seccion{
     width:90%;
@@ -78,7 +78,7 @@ body{
     letter-spacing:3px;
 }
 
-/* ========= TARJETA DE PRECIOS ========= */
+
 
 .tarjeta-precios{
     width:350px;
@@ -110,7 +110,7 @@ body{
     margin:10px 0;
 }
 
-/* ========= PRODUCTOS ========= */
+
 
 .productos{
     display:grid;
@@ -240,7 +240,7 @@ body{
     margin-bottom:15px;
 }
 
-/* ========= SCROLL ========= */
+
 
 ::-webkit-scrollbar{
     width:10px;
@@ -255,7 +255,7 @@ body{
     border-radius:20px;
 }
 
-/* ========= RESPONSIVE ========= */
+
 
 @media(max-width:768px){
 
@@ -271,7 +271,7 @@ body{
         padding:20px;
     }
 }
-    /* Barra superior */
+    
     .navbar {
       display: flex;
       justify-content: space-between;
@@ -290,7 +290,7 @@ body{
       text-decoration: none;
     }
 
-    /* Botón de 3 rayas (☰) */
+    
     .hamburger {
       display: flex;
       flex-direction: column;
@@ -312,7 +312,7 @@ body{
       transition: all 0.3s ease;
     }
 
-    /* Animación a "X" cuando está abierto */
+    
     .hamburger.active span:nth-child(1) {
       transform: translateY(8.5px) rotate(45deg);
     }
@@ -323,7 +323,7 @@ body{
       transform: translateY(-8.5px) rotate(-45deg);
     }
 
-        /* Panel lateral deslizante desde la IZQUIERDA */
+        
     .side-menu {
       position: fixed;
       top: 0;
@@ -337,7 +337,7 @@ body{
       box-shadow: 4px 0 15px rgba(0, 0, 0, 0.3);
     }
 
-    /* Clase que muestra el menú */
+ 
     .side-menu.active {
       left: 0; /* Cambiado de right a left */
     }
@@ -366,7 +366,7 @@ body{
       color: #ffffff;
     }
 
-    /* Fondo oscuro detrás del menú */
+  
     .overlay {
       position: fixed;
       top: 0;
